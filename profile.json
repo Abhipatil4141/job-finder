@@ -29,10 +29,10 @@
 "site:vertafore.com careers .NET Angular Hyderabad",
 "site:india-appliedsystems.icims.com .NET Angular",
 "site:jobs.siemens-healthineers.com .NET Angular India",
-"site:jobs.siemens.com .NET Angular India"
+"site:jobs.siemens.com .NET Angular India",
 
     
-  ],
+  ]
   "searches_per_run": 2,
   "alert_feeds": [],
   "core_skills": [".net", "c#", "asp.net", "web api", "entity framework", "sql server", "postgresql","SVN"],
