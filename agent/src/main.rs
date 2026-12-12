@@ -274,9 +274,10 @@ fn keyword_score(p: &Profile, j: &mut Job) {
         .captures(&text)
     {
         let min: u32 = c[1].parse().unwrap_or(0);
-        if (7.0..=p.experience_years).contains(&(min as f32)) {
+        let min_f = min as f32;
+        if min_f >= 1.0 && min_f <= p.experience_years + 1.0 {
             score += 10;
-        } else if min < 4 {
+        } else if min >= 5 {
             score -= 15;
         }
     }
