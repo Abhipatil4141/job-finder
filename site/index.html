@@ -342,7 +342,7 @@ function openLetter(id) {
   $("dTitle").textContent = j.title;
   $("dWho").textContent = `${j.company} · ${j.location} · ${j.source}`;
   $("dEmail").value = e.email ?? j.recruiter_email ?? "";
-  $("dSubject").value = e.subject ?? (j.cover_subject || `Application for ${j.title} – Sandeep Miriyala`);
+  $("dSubject").value = e.subject ?? (j.cover_subject || `Application for ${j.title} – Abhijeet Patil`);
   $("dLetter").value = e.letter ?? j.cover_letter ?? "";
   $("dApply").href = j.url;
   updateMail();
