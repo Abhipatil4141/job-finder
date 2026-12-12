@@ -32,7 +32,7 @@
 "site:jobs.siemens.com .NET Angular India"
 
     
-  ]
+  ],
   "searches_per_run": 2,
   "alert_feeds": [],
   "core_skills": [".net", "c#", "asp.net", "web api", "entity framework", "sql server", "postgresql","SVN"],
